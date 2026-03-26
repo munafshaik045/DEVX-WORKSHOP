@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.heading{
+    color: rgb(124, 228, 247);
+    text-align: center;
+    font-size: 90px;
+    border: 1px solid blue;
+}
+button{
+    color: blue;
+}
+img{
+    height: 200px;
+    width: 100px;
+}
+.ram{
+    border:3px solid black;
+    display:flex;
+    flex-direction: column;
+    padding: 10px;
+    height: auto;
+    width: 500px;
+    background-color: rgb(241, 25, 151);
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+}
+.ram input{
+    width: 200px;
+    background-color: whitesmoke;
+    color: blue;
+}

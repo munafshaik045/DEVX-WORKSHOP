@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.sign{
+    background-color: rgb(168, 215, 230);
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.sign input{
+    padding: 5px;
+    border-radius: 13px;
+}
+.btn{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: blanchedalmond;
+}
